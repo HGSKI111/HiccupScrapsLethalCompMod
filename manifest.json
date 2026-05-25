@@ -1,0 +1,10 @@
+{
+    "name":"HiccupScraps",
+    "version_number":"1.1.0",
+    "description":"Adds hiccup as scrap to the game",
+    "website_url":"https://github.com/HGSKI111",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2100",
+        "TeamXiaolan-DawnLib-0.9.3"
+    ]
+}
